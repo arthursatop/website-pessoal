@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Início</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* HERO DA PÁGINA INICIAL */
+    .hero {
+      background-color: #4f46e5;
+      color: #ffffff;
+      padding: 64px 24px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      opacity: 0.9;
+      margin-bottom: 24px;
+    }
+
+    .hero-botoes {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-branco {
+      background-color: #ffffff;
+      color: #4f46e5;
+      padding: 10px 22px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-block;
+      border: none;
+    }
+
+    .btn-branco:hover {
+      background-color: #e0e0ff;
+    }
+
+    .btn-outline-branco {
+      background-color: transparent;
+      color: #ffffff;
+      padding: 10px 22px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-block;
+      border: 2px solid #ffffff;
+    }
+
+    .btn-outline-branco:hover {
+      background-color: rgba(255,255,255,0.15);
+    }
+
+  
+    /* RESUMO */
+    .resumo-texto {
+      font-size: 15px;
+      color: #555555;
+      line-height: 1.8;
+    }
+
+    /* LINK VER MAIS */
+    .ver-mais {
+      display: inline-block;
+      margin-top: 14px;
+      font-size: 14px;
+      color: #4f46e5;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .ver-mais:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVEGAÇÃO -->
+  <nav>
+    <a href="index.html" class="nav-logo">Home</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="ativo">Início</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="portfolio.html">Portfólio</a></li>
+      <li><a href="novidades.html">Novidades</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Olá, eu sou Arthur Sato</h1>
+    <p>Estudante de Ciência da Computação apaixonado por tecnologia e código</p>
+    <div class="hero-botoes">
+      <a href="portfolio.html" class="btn-branco">Ver meus projetos</a>
+      <a href="contato.html" class="btn-outline-branco">Entrar em contato</a>
+    </div>
+  </section>
+
+  <!-- CONTEÚDO -->
+  <div class="container">
+
+    <!-- SOBRE MIM RESUMIDO -->
+    <div class="secao">
+      <p class="secao-titulo">Quem sou eu?</p>
+      <p class="resumo-texto">
+        Meu nome é Arthur Sato, estou cursando o primeiro período de Ciência da Computação. Vim de uma transferência, estava indo para o quarto período. Gosto muito de codar e estou no começo da minha carreira.
+      </p>
+      <a href="sobre.html" class="ver-mais">Saiba mais sobre mim →</a>
+    </div>
+
+    <div class="divisor"></div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 - Arthur Sato Pereira.
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* LAYOUT COLUNA */
+    .contato-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    /* REDES SOCIAIS */
+    .rede-social {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background-color: #ffffff;
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 12px;
+      text-decoration: none;
+      color: #333333;
+      transition: border-color 0.2s;
+    }
+
+    .rede-social:hover {
+      border-color: #4f46e5;
+    }
+
+    .rede-icone {
+      width: 42px;
+      height: 42px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .rede-github .rede-icone  { background-color: #f0f0f0; }
+    .rede-linkedin .rede-icone { background-color: #e8f0fe; }
+    .rede-instagram .rede-icone { background-color: #fce7f3; }
+
+    .rede-info h4 {
+      font-size: 15px;
+      font-weight: bold;
+      color: #111111;
+      margin-bottom: 2px;
+    }
+
+    .rede-info p {
+      font-size: 13px;
+      color: #888888;
+    }
+
+    .rede-seta {
+      margin-left: auto;
+      color: #aaaaaa;
+      font-size: 18px;
+    }
+
+    /* FORMULÁRIO */
+    .form-titulo {
+      font-size: 16px;
+      font-weight: bold;
+      color: #111111;
+      margin-bottom: 20px;
+    }
+
+    /* MENSAGEM DE SUCESSO */
+    .mensagem-sucesso {
+      display: none;
+      background-color: #dcfce7;
+      border: 1px solid #86efac;
+      border-radius: 8px;
+      padding: 16px 20px;
+      font-size: 14px;
+      color: #166534;
+      margin-top: 12px;
+    }
+
+    /* INFORMAÇÕES DIRETAS */
+    .info-direta {
+      background-color: #f8f8ff;
+      border: 1px solid #e0e0ff;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+    }
+
+    .info-direta p {
+      font-size: 14px;
+      color: #555555;
+      line-height: 1.7;
+    }
+
+    .info-direta a {
+      color: #4f46e5;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .info-direta a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 650px) {
+      .contato-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVEGAÇÃO -->
+  <nav>
+    <a href="index.html" class="nav-logo">Home</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="portfolio.html">Portfólio</a></li>
+      <li><a href="novidades.html">Novidades</a></li>
+      <li><a href="contato.html" class="ativo">Contato</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+
+    <h1 class="titulo-pagina">Contato</h1>
+    <p class="subtitulo-pagina">Entre em contato comigo!</p>
+
+    <div class="contato-layout">
+
+      <!-- COLUNA ESQUERDA: REDES SOCIAIS -->
+      <div>
+        <p class="secao-titulo">Redes sociais</p>
+
+        <div class="info-direta">
+          <p>Sinta-se à vontade para me contatar por qualquer um dos canais abaixo.</p>
+        </div>
+
+        <a href="https://github.com/arthursatop" target="_blank" class="rede-social rede-github">
+          <div class="rede-icone">🐙</div>
+          <div class="rede-info">
+            <h4>GitHub</h4>
+            <p>github.com/arthursatop</p>
+          </div>
+          <span class="rede-seta">→</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/arthur-sato-a51432333/" target="_blank" class="rede-social rede-linkedin">
+          <div class="rede-icone">💼</div>
+          <div class="rede-info">
+            <h4>LinkedIn</h4>
+            <p>linkedin.com/in/arthursato</p>
+          </div>
+          <span class="rede-seta">→</span>
+        </a>
+
+        <a href="https://www.instagram.com/_arthur.sato/" target="_blank" class="rede-social rede-instagram">
+          <div class="rede-icone">📸</div>
+          <div class="rede-info">
+            <h4>Instagram</h4>
+            <p>@_arthur.sato</p>
+          </div>
+          <span class="rede-seta">→</span>
+        </a>
+
+        <div class="divisor"></div>
+
+        <p class="secao-titulo">E-mail direto</p>
+        <div class="card">
+          <p style="font-size: 14px; color: #555555; margin-bottom: 8px;">Mande um e-mail.</p>
+          <a href="mailto:arthur.sato@email.com" style="font-size: 15px; color: #4f46e5; font-weight: bold; text-decoration: none;">
+            arthur.sato21@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <!-- COLUNA DIREITA: FORMULÁRIO -->
+      <div>
+        <p class="secao-titulo">Envie uma mensagem</p>
+
+        <div class="card">
+          <p class="form-titulo">Manda seu e-mail</p>
+
+          <div class="form-grupo">
+            <label for="nome">Seu nome</label>
+            <input type="text" id="nome">
+          </div>
+
+          <div class="form-grupo">
+            <label for="email">Seu e-mail</label>
+            <input type="email" id="email">
+          </div>
+
+          <div class="form-grupo">
+            <label for="assunto">Assunto</label>
+            <input type="text" id="assunto">
+          </div>
+
+          <div class="form-grupo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" placeholder="Escreva sua mensagem aqui..."></textarea>
+          </div>
+
+          <button class="btn btn-principal" onclick="enviarFormulario()" style="width: 100%;">
+            Enviar mensagem
+          </button>
+
+          <div class="mensagem-sucesso" id="sucesso">
+            ✅ Mensagem enviada com sucesso! Responderei em breve.
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 - Arthur Sato Pereira.
+  </footer>
+
+  <script>
+    function enviarFormulario() {
+      var nome = document.getElementById('nome').value.trim();
+      var email = document.getElementById('email').value.trim();
+      var mensagem = document.getElementById('mensagem').value.trim();
+
+      if (nome === '' || email === '' || mensagem === '') {
+        alert('Por favor, preencha pelo menos nome, e-mail e mensagem.');
+        return;
+      }
+
+      // Mostrar mensagem de sucesso
+      document.getElementById('sucesso').style.display = 'block';
+
+      // Limpar campos
+      document.getElementById('nome').value = '';
+      document.getElementById('email').value = '';
+      document.getElementById('assunto').value = '';
+      document.getElementById('mensagem').value = '';
+    }
+  </script>
+
+</body>
+</html>
